@@ -158,8 +158,7 @@ SunContract employs an international team with vision, expertise, innovative thi
 Welcome to digital commodity revolution.
 
 # References
-1. **Bloomberg New Energy Finance** https://www.bnef.com/dataview/new-energy-outlook-2016/index.
-html
+1. **Bloomberg New Energy Finance** https://www.bnef.com/dataview/new-energy-outlook-2016/index.html
 2. **Rocky Mountain Institute** http://www.rmi.org/RFGraph-US_installed_wind_solar_power_capacities
 3. **CompareMySolar Ltd.** http://blog.comparemysolar.co.uk/compare-the-best-solar-panelsyingli-market-leader-versus-first-solar-thin-film-versus-sunpowerhigh-efficiency/
 4. **Bloomberg New Energy Finance** https://www.bnef.com/dataview/new-energy-outlook-2016/index.html
