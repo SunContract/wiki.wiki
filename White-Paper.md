@@ -24,7 +24,7 @@ Figure 2 shows the price and efficiency of solar panels. It is clear that over t
 
 Blockchain technology offers great potential too. It fits perfectly into the renewable energy sector because it enables direct (peer-to-peer) services closer to consumers and producers and offers transparency and local energy self-sustainability. We offer you the opportunity to be a part of SunContract. With this project we could build the largest electrical power pool that will enable energy self-sufficient entities and financial benefits by combining the best features of two, at first glance very different, worlds. Using the advantages of blockchain technology to disrupt services in the energy sector is a new and exciting prospect.
 
-SunContract is dedicated to:
+### SunContract is dedicated to:
 * Transform electrical energy into a digital commodity;
 * Enable personal contribution for improving the global situation;
 * Support self-consumption and self-sufficiency;
