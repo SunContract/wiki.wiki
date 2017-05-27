@@ -14,3 +14,24 @@ Electricity is one of the cornerstones for a modern society to function. Househo
 In its current state, the energy market is facing challenges in the form of centralized conventional power stations that often require high costs of energy transmission over long distance. The existing electricity model with its infrastructure will not be able to cope with the increasing electricity demand that is expected to more than double by 2050. A change of the model is necessary with a shift to decentralized energy production supported by renewable energy. There has already been some movement towards renewable and sustainable distributed energy systems in recent years. Let’s look at an example from the USA and the research done by Rocky Mountain Institute. Projections in figure 1 show that in 2015 roughly 15% of the total power generated in the USA was from wind and solar power. By 2050, it is expected to be around 71% and if you add other renewable energy sources like hydro, geothermal power and biomass it could go as high as 80%.
 
 ![U.S. installed wind and solar power capacities and projections](https://i.imgur.com/kZsPvzy.png)
+
+Renewable energy obtained mostly from hydro, wind and solar power will
+definitely help pave the way to a cleaner, more sustainable energy future.
+
+Figure 2 shows the price and efficiency of solar panels. It is clear that over the past few years the cost of solar energy systems has dropped significantly, giving easier access to affordable, clean energy. With renewable resources, energy production became more decentralized, local and moved closer to consumption points. A distributed energy system generates power on-site, at the point of consumption and therefore significantly decreases the cost, complexity, interdependencies and inefficiencies associated with transmission and distribution.
+
+![Panel efficiency and price](https://i.imgur.com/70VwzHf.png)
+
+Blockchain technology offers great potential too. It fits perfectly into the renewable energy sector because it enables direct (peer-to-peer) services closer to consumers and producers and offers transparency and local energy self-sustainability. We offer you the opportunity to be a part of SunContract. With this project we could build the largest electrical power pool that will enable energy self-sufficient entities and financial benefits by combining the best features of two, at first glance very different, worlds. Using the advantages of blockchain technology to disrupt services in the energy sector is a new and exciting prospect.
+
+SunContract is dedicated to:
+* Transform electrical energy into a digital commodity;
+* Enable personal contribution for improving the global situation;
+* Support self-consumption and self-sufficiency;
+* Take the full potential of local renewable resources;
+* Take advantage of blockchain technologies;
+* Enable transparent transactions between producers and consumers through the Pool, based on smart-contracts;
+* Lowering costs by reducing the role of the middleman;
+* Strengthen the cryptocurrency network;
+* Connect people worldwide, borderless;
+* Take an important step towards reducing global warming.
