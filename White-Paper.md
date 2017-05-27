@@ -72,3 +72,24 @@ Blockchain also puts a time stamp on every transaction which means that you can 
 
 ### Transaction
 Transactions made through blockchain are trustworthy, transparent, traceable and time stamped, which makes them better, cheaper and generally more efficient than existing ones.
+
+The five D’s represent the features of renewable solar energy that can be
+achieved with the blockchain technology:
+
+### Digitization
+With digitalization of electricity in the form of SNC coins we give it digital value. Electricity as a digital asset is now flexible, transferable and tradeable on the cryptocurrency exchange. All of this enhances the ability to trade electricity, execute payments and even speculate on the exchange. This versatile use of a digital asset increases its value.
+
+### Decarbonization
+The rate of decarbonization needs to be accelerated in order to achieve the greenhouse gas (GHG) emissions target set by the U.S. and Europe at 80% by 2050 (5) and in order to achieve this goal we need to increase the utilization of renewables.
+
+
+### Deregulation
+The energy industry does not yet provide a level playing field. Conventional energy is subsidized in many markets and consumer segments. A conducive policy framework is a prerequisite for clean energy. Government energy policies should foster innovation as well as investment in utility-scale technologies to phase out carbon-intensive production facilities. The potential of solar and other renewables can only be realized with regulatory support in the direction of renewable energy and self-sustainability.
+
+### Decentralization
+Decentralization is the process of redistributing or dispersing functions, powers, people or things away from a central location or authority. In energy sector this definition fits perfectly and gives back power to the people-literally and figuratively, by enabling each and everybody to make a change by themselves.
+
+### Democratization
+Democratization of energy supply facilitates access to power as well as flexibility to choose the source of power. Distributed generation of electrical energy is an efficient mechanism to democratize supply across markets.
+
+SunContract’s disruptive model joins together the best features of blockchain technology (5 T’s) and renewable energy (5 D’s) to create an entirely new service that will revolutionize the existing market! If we are to reach a P2P level of energy trading, we need to establish the platform that represents the basis. This is why our focus is directed at the *SunContract Energy Pool*, which is the first and most important step towards our long term goal. Here we present independent solar power producers an opportunity to join SunContract Energy Pool and provide clean energy to power consumers that are connected to the Pool.
