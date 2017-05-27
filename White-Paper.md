@@ -35,3 +35,5 @@ Blockchain technology offers great potential too. It fits perfectly into the ren
 * Strengthen the cryptocurrency network;
 * Connect people worldwide, borderless;
 * Take an important step towards reducing global warming.
+
+SunContract project aims to create a sun-driven economy. Our team has remarkable ideas on how to integrate blockchain technology into the energy sector, improve services and increase economic, environmental and social benefits. The funds we gather will allow us to develop and implement a variety of innovations that we are planning for this sector in the near future. This is a truly big opportunity in the energy market with the potential to reward all participants; the consumer with lower costs and cleaner energy, producers with better compensation for the electricity they produce and SunContract by becoming a fast growing firm and a market leader. With your contribution we can start working on making our planet cleaner and safer, while making some money in the process. Win-win, right?
