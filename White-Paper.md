@@ -93,3 +93,53 @@ Decentralization is the process of redistributing or dispersing functions, power
 Democratization of energy supply facilitates access to power as well as flexibility to choose the source of power. Distributed generation of electrical energy is an efficient mechanism to democratize supply across markets.
 
 SunContract’s disruptive model joins together the best features of blockchain technology (5 T’s) and renewable energy (5 D’s) to create an entirely new service that will revolutionize the existing market! If we are to reach a P2P level of energy trading, we need to establish the platform that represents the basis. This is why our focus is directed at the **SunContract Energy Pool**, which is the first and most important step towards our long term goal. Here we present independent solar power producers an opportunity to join SunContract Energy Pool and provide clean energy to power consumers that are connected to the Pool.
+
+# How does it work?
+With the funds we gather we will develop new services. These services will optimize and disrupt energy trading. With the contribution of each and every one of you, we can make it happen.
+
+The first project that will be implemented is SunContract Energy Pool (Pool). The idea is to join together electrical power producers and consumers and enable them to trade electricity through the Pool. After successful registration everybody can join the Pool. But in order to actually trade electricity one would need to obtain SunContract Coins (SNC). SNC’s will be issued at SunContract Initial Coin Offering (ICO) as a software and energy licence to use Pool and solar energy. The price of one SNC will initially be determined in accordance with the amount of funds raised through the ICO. Early participants will be offered a discount price as explained in an upcoming chapter. After the ICO is concluded, SNC will also be available on the crypto currency exchanges, where the price will be determined according to market mechanisms.
+
+This is a simplified example of how SunContract Energy Pool will work:
+
+### Consumer:
+First of all, the registration through the mobile app is necessary to enter the Pool. Registration will be fast and easy and will enable quick and simple smart contract signing. This is all the consumer needs to do in order to start buying electricity from the Pool. If person A already has SNC from their participation in the ICO, he or she can simply use them to obtain electricity from the Pool. Other users will have to buy SNC on the exchange in order to buy electricity from the Pool. The app will allow this transformation automatically. Due to huge potential of electricity demand worldwide and competitive electricity price in the Pool, the demand for coins will grow constantly and with it also their value.
+
+### Producer:
+Person B has a solar power plant and he is a producer of clean renewable energy. He is currently selling his electricity to huge trading companies, where his position to negotiate is weaker. By joining the Pool, he could get better compensation for his energy. He receives SNC’s, which can then be traded on the exchange to get fiat currencies. The app will have an option to automatically transform SNC’s to Euros, Dollars or any other currencies to minimize the producer’s risk.
+
+A crucial aspect in developing a Suncontract Energy Pool is a mobile app. SunContract is already developing an app in order to make it user friendly and simple. In order to be a part of the Pool you have to register through this app. Once the registration is complete you join the SunContract community and can immediately enjoy all the benefits offered, being a power producer, consumer or both (prosumer).
+
+# SunContract coins (SNC)
+
+By participating in the ICO you will receive SNC coins. How many coins you get depends on the amount of funds you use, and the total amount of funds gathered through ICO, which will also determine the value of SNC coin.
+
+SunContract will issue 1 billion SNC’s. Coin value and the amount of coins distributed to each ICO participant will be determined after the end of the ICO period, given the total amount of funds raised. 100% of funds raised through the ICO represent the 1 billion coins issued. 80% of the coins will be distributed to ICO participants, the rest (20%) is appointed to the team of developers, advisors and escrows. We also offer a boost to the amount of your coins through participation in the Bounty scheme, or by obtaining the Early bird bonus.
+
+## Bounty:
+The share of the coins for each bounty participant will be as big as his contribution. The more effort one puts into promoting SunContract, the bigger the reward. A bounty will be distributed for different participation methods, such as:
+* signature campaign participants at Bitcointalk.org,
+* following and promoting SunContract Twitter account,
+* publishing and posting SunContract on blogs,
+* topic translating.
+
+## Early bird bonus
+We also decided to reward early participants. The sooner you join, the greater the bonus that will be appointed to you. We will use the following schedule:
+* week 1 + 15% bonus,
+* week 2 + 10% bonus,
+* week 3 + 5% bonus,
+* week 4 no bonus.
+
+# How ICO funds will be used?
+* 50% development
+* 25% marketing and sales
+* 15% operations
+* 10% legal
+
+![ICO funds distribution](https://i.imgur.com/9ZrpB4o.png)
+
+1. The process of Initial Coin Offering will start according to the project
+start strategy.
+2. During the crowdfunding process: A link will be posted on our SunContract webpage, where all ICO participants will be able to create their user accounts. We will have full transparency regarding the amount and type of funds we gather on our "scale of gathered funds".
+3. . After the 30 days period, which follows the conclusion of the ICO, our 1 billion SNC coins will be distributed to ICO participants, including SNC coins for reward. The value of the SNC coin will be proportional to the total amount of funds raised. If the ICO fails to reach our minimum threshold, all of the funds will be reimbursed.
+
+## Project roadmap with important milestones
