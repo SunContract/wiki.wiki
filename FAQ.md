@@ -1,5 +1,5 @@
 #### 1. When will the token sale start?
-* The token sale will start in June. Exact date will be announced in the [BitcoinTalk](https://bitcointalk.org/index.php?topic=1934763.0) thread soon. You can also subscribe to our mailing list at suncontract.org for updates.
+The token sale will start in June. Exact date will be announced in the [BitcoinTalk](https://bitcointalk.org/index.php?topic=1934763.0) thread soon. You can also subscribe to our mailing list at suncontract.org for updates.
 
 #### 2. How many tokens will be issued?
 * 1 billion tokens.
