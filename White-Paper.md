@@ -151,3 +151,17 @@ Amount raised | Milestone
 40.000 ETH – 80.000 ETH | Commercialization of SunContract Platform
 80.000 ETH – 140.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
 140.000 ETH – 200.000 ETH | Acquisitions and expansions, increasing the market share
+
+# Conclusion
+SunContract employs an international team with vision, expertise, innovative thinking, openness, management skills, marketing knowledge, developers coming from various backgrounds from IT, energetic, finance, cryptocurrency etc. An international team, with various expertise and background assembled to implement this project. We are proud to have talented people from many companies working on this great project. Being the first in the market, connecting crypto world and electricity is a great opportunity that you should not miss and SunContract is the one to present it to you.
+
+Welcome to digital commodity revolution.
+
+# References
+1. **Bloomberg New Energy Finance** https://www.bnef.com/dataview/new-energy-outlook-2016/index.
+html#section-0
+2. **Rocky Mountain Institute** http://www.rmi.org/RFGraph-US_installed_wind_solar_power_capacities
+3. **CompareMySolar Ltd.** http://blog.comparemysolar.co.uk/compare-the-best-solar-panelsyingli-market-leader-versus-first-solar-thin-film-versus-sunpowerhigh-efficiency/
+4. **Bloomberg New Energy Finance** https://www.bnef.com/dataview/new-energy-outlook-2016/index.
+html
+5. **European Commission: SETIS** https://setis.ec.europa.eu/newsroom/news/business-usual-seeseu-miss-2050-ghg-targets
