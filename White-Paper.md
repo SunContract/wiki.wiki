@@ -1,0 +1,16 @@
+An energy trading platform that utilises blockchain technology to
+create a new DISRUPTIVE model for buying and selling electricity.
+
+# Abstract
+SunContract disrupts the energy sector with a new business model, supported by the blockchain technology. Blockchain takes over the role of the middle man as a technology infrastructure, which can be trusted by default. SunContract is a platform that directly connects electricity producers and consumers into an electricity pool based on smart contracts, which is a new, exciting and prosperous way toward peer to peer electricity trading.
+
+The SunContract’s vision is to support a global self-sufficient energy community based on renewable energy by digitalization of electricity. By making it digital, electricity becomes a globally exchangeable commodity with added value.
+
+# Introduction
+SunContract is a project that connects three enormously potential areas: electricity, blockchain and people. Growth and development in each of these fields is important for the quality of our lives. But joined together into a new, disruptive model of energy trading, they have the power to make our planet a better place to live in. Supporting SunContract means supporting sustainability because it brings together energy producers and consumers with common interests: to save money and to create a decentralized, smart and clean future.
+
+Electricity is one of the cornerstones for a modern society to function. Households, hospitals, air traffic systems, street lights, communication and financial service industries are all dependent on electricity. The renewable energy market is developing fast, due to increasing energy demands and greater awareness of climate changes. This consequently opens interesting new opportunities. Research by Bloomberg New Energy Finance (1) shows that by 2040 more than 60% of total investment into the energy sector will go into renewables, which means that the total global investment will be $11.4 trillion of which $7.8 trillion will go into renewable energies and only $3.2 trillion into fossil fuel energy. This is a significant increase of investments into the renewable energy sector, especially into wind and solar power energy, according to Bloomberg it amounts to more than 65% of total investment into renewables.
+
+In its current state, the energy market is facing challenges in the form of centralized conventional power stations that often require high costs of energy transmission over long distance. The existing electricity model with its infrastructure will not be able to cope with the increasing electricity demand that is expected to more than double by 2050. A change of the model is necessary with a shift to decentralized energy production supported by renewable energy. There has already been some movement towards renewable and sustainable distributed energy systems in recent years. Let’s look at an example from the USA and the research done by Rocky Mountain Institute. Projections in figure 1 show that in 2015 roughly 15% of the total power generated in the USA was from wind and solar power. By 2050, it is expected to be around 71% and if you add other renewable energy sources like hydro, geothermal power and biomass it could go as high as 80%.
+
+![U.S. installed wind and solar power capacities and projections](https://i.imgur.com/kZsPvzy.png)
