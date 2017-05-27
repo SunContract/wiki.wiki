@@ -143,3 +143,11 @@ start strategy.
 3. . After the 30 days period, which follows the conclusion of the ICO, our 1 billion SNC coins will be distributed to ICO participants, including SNC coins for reward. The value of the SNC coin will be proportional to the total amount of funds raised. If the ICO fails to reach our minimum threshold, all of the funds will be reimbursed.
 
 ## Project roadmap with important milestones
+Amount raised | Milestone
+--- | ---
+0 – 20.000 ETH | Minimum threshold
+20.000 ETH | Development of SunContract Platform
+20.000 ETH – 40.000 ETH | Implementation of SunContract Platform on national level
+40.000 ETH – 80.000 ETH | Commercialization of SunContract Platform
+80.000 ETH – 140.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
+140.000 ETH – 200.000 ETH | Acquisitions and expansions, increasing the market share
