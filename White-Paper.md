@@ -37,3 +37,38 @@ Blockchain technology offers great potential too. It fits perfectly into the ren
 * Take an important step towards reducing global warming.
 
 SunContract project aims to create a sun-driven economy. Our team has remarkable ideas on how to integrate blockchain technology into the energy sector, improve services and increase economic, environmental and social benefits. The funds we gather will allow us to develop and implement a variety of innovations that we are planning for this sector in the near future. This is a truly big opportunity in the energy market with the potential to reward all participants; the consumer with lower costs and cleaner energy, producers with better compensation for the electricity they produce and SunContract by becoming a fast growing firm and a market leader. With your contribution we can start working on making our planet cleaner and safer, while making some money in the process. Win-win, right?
+
+# Great opportunity
+Our team has been active both on energy and IT markets for years. We are well aware of opportunities and have the knowledge and innovative ideas for new perspective services that can be implemented with blockchain technology. We would like to offer you a chance to become a part of the success story.
+
+There are opportunities for great profits in the energy sector due to two important factors. One is that the consumption of electricity is rising. While the second is that currently about 80% of people in the world have access to electricity and this number will only increase in the near future.
+
+With economic growth and development the need for electricity also increases. An estimation presented during the Event Horizon 2017 in Vienna (Energy Blockchain Conference) predicted that in 30 years the existing levels of energy will only suffice to maintain the existing infrastructure, given the population growth and the fact that more and more products use electricity as their primary source. And when energy storage and the automobile industry reach the break-through point, electricity consumption is expected to double. Figure 3 shows the increasing demand for electric vehicles, which will be a significant factor in increased demand.
+
+![Power demand for electric vehicles](https://i.imgur.com/Rm4VdZu.png)
+
+There is no question about demand, it is huge and then there is the gap between retail price and bulk price of electricity. On average, only one third of the retail electricity price is on the energy itself, the rest are different charges that increase your bill, for example; distribution charge, customer charge, state tax adjustment charge, consumer education charge and some others. Introducing blockchain into the energy market means reducing costs by diminishing the effect of the middleman. It also means optimizing consumption and production of electricity and thus transferring the add-value directly to consumers and producers.
+
+The goal of SunContract is to replace the existing middleman role with blockchain technology in order to connect independent power producers (supply) and power consumers (demand) through the SunContract Pool via smart contracts. Smart contracts are blockchain based programs that aim to provide trust and security superior to traditional contract law and to reduce other transaction costs associated with contracting while also saving a lot of time, since they are executed as soon as agreed by all participants. With connecting energy sector and cryptographic infrastructure there is plenty of room for business process optimization, and more transparent and efficient functioning within the energy sector. With this new approach, the retail price of electricity can be diminished and that gives us an opportunity to reach an important market share. Using SunContract Pool without intermediaries in a prosperous energy sector is very promising and we can all benefit greatly from it.
+
+# The vision
+Our primary objective and long term goal is energy peer to peer trading (P2P). But in order to achieve that level in energetics, a few other implications need to be addressed, starting with the SunContract Energy Pool. How the energy sector and blockchain technology fit together perfectly can be seen through the following analysis:
+
+## Combining 5 T'S and 5 D'S
+The five T’s represent the fundamental features of blockchain that are crucial for implementation on the energy market:
+![5 T's and 5 D's](https://i.imgur.com/ybXC0ya.png)
+
+### Trust
+With blockchain technology there is no need for a trusted 3rd party to oversee energy transactions or any other services. Rules are autonomously proposed and communicated. The use of smart contracts enables all included parties to trust the technology and not rely on each other. This removes uncertainty and improves the service.
+
+### Transparency
+All transactions are public and once on the blockchain cannot be altered in any way. This ensures a healthy business environment for all participants, for energy producers and, consumers.
+
+### Traceability
+Every transaction written on the blockchain can be traced back to the address from which it was executed. The identity of the users is never in jeopardy as it is only possible to trace the address and not the person behind it.
+
+### Time stamp
+Blockchain also puts a time stamp on every transaction which means that you can at any time check the exact moment of transaction execution.
+
+### Transaction
+Transactions made through blockchain are trustworthy, transparent, traceable and time stamped, which makes them better, cheaper and generally more efficient than existing ones.
