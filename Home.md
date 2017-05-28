@@ -1,4 +1,4 @@
 Welcome to SunContract wiki!
 
-[Whitepaper](https://github.com/SunContract/wiki/wiki/White-Paper)
-[FAQ](https://github.com/SunContract/wiki/wiki/FAQ)
+* [FAQ](https://github.com/SunContract/wiki/wiki/FAQ)
+* [Whitepaper](https://github.com/SunContract/wiki/wiki/White-Paper)
