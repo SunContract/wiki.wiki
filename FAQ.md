@@ -11,7 +11,7 @@ We'll add more trusted escrows before the token sale.
 #### 1. What is SunContract?
 SunContract is a platform that utilises blockchain technology in order to create a new disruptive model for energy trading.
 
-#### 2. What is SunContract Energy Pool?
+#### 2. What is the SunContract Energy Pool?
 This is a first step towards P2P energy exchange. SunContract Energy Pool connects renewable solar power producers and consumers.
 
 #### 3. Why should I join SunContract energy pool?
