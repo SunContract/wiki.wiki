@@ -1,7 +1,7 @@
 ### Table of contents
-* Misc (#misc)
-* About SunContract (#about)
-* [Token sale](#tokensale)
+* [Misc](#misc)
+* [About SunContract](#about-the-project)
+* [Token sale](#token-sale)
 
 ### Misc
 
