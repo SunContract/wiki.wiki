@@ -1,8 +1,21 @@
-#### 1. When will the token sale start?
-The token sale will start in June. Exact date will be announced in the [BitcoinTalk](https://bitcointalk.org/index.php?topic=1934763.0) thread soon. You can also subscribe to our mailing list at suncontract.org for updates.
+### Misc
 
-#### 2. How many tokens will be issued?
-1 billion tokens.
+#### 1. Your whitepaper isn't technical enough, how does the Ethereum smart contract work?
+We'll publish a technical whitepaper before the token sale.
+
+#### 2. There's only 1 person listed as escrow. How can we trust one person?
+We'll add more trusted escrows before the token sale.
+
+### About the project
+
+#### 1. What is SunContract?
+SunContract is a platform that utilises blockchain technology in order to create a new disruptive model for energy trading.
+
+#### 2. What is SunContract Energy Pool?
+This is a first step towards P2P energy exchange. SunContract Energy Pool connects renewable solar power producers and consumers.
+
+#### 3. Why should I join SunContract energy pool?
+With joining SunContract you personally contribute to a cleaner planet by using renewables. There is also a financial benefit for consumers and producers due to optimisation enabled by blockchain.
 
 #### 3. Where from do we get transmission lines to send and to receive electricity?
 We will use existing transmission and distribution grid infrastructure.
@@ -12,3 +25,31 @@ Transmission grids within Europe are interconnected, but Europe and US grids are
 
 #### 5. Will this project only support renewable energy?
 SunContract would like to take the full potential of renewables but is not limited only to them.
+
+#### 6. Is there a market for SunContract?
+Yes! Electricity is a resource that is used every single day in the entire planet. Given the prices that are now on the market, we will offer a cheaper alternative to everybody. That is why we consider the whole world as our potential market.
+
+#### 7. How can I become an active user of SunContract Energy Pool?
+You can become a member of SunContract Energy Pool in two ways:
+* First option is through ICO where you obtain SNC’s (SunContract coins), that represent electricity as a digital commodity.
+* Second option is by registering through our mobile APP and thus becoming an active user (consumer or producer).
+
+### Token sale
+
+#### 1. When will the token sale start?
+The token sale will start in June. Exact date will be announced in the [BitcoinTalk](https://bitcointalk.org/index.php?topic=1934763.0) thread soon. You can also subscribe to our mailing list at suncontract.org for updates.
+
+#### 2. How many tokens will be issued?
+1 billion tokens.
+
+#### 3. How to participate in the token sale?
+You'll need to register on SunContract web page - [https://suncontract.org/#tokensale](https://suncontract.org/#tokensale).
+
+#### 4. Which cryptocurrencies do you accept?
+We'll accept Bitcoin and Ether. If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/).
+
+#### 5. Can I make multiple deposits to the ICO?
+Yes. You can for example make Bitcoin deposit today and Ether deposit tomorrow, because each deposit is tracked separately.
+
+#### 6. When will I get my SNC coins?
+SNC tokens will be issued within 30 days after the token sale.
