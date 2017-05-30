@@ -36,7 +36,7 @@ Yes! Electricity is a resource that is used every single day in the entire plane
 
 #### 7. How can I become an active user of SunContract Energy Pool?
 You can become a member of SunContract Energy Pool in two ways:
-* First option is through ICO where you obtain SNC’s (SunContract coins), that represent electricity as a digital commodity.
+* First option is through the token sale where you obtain SNC’s (SunContract coins), that represent electricity as a digital commodity.
 * Second option is by registering through our mobile APP and thus becoming an active user (consumer or producer).
 
 #### 8. Which countries does your solution support?
@@ -56,7 +56,7 @@ You'll need to register on SunContract web page - [https://suncontract.org/#toke
 #### 4. Which cryptocurrencies do you accept?
 We'll accept Bitcoin and Ether. If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/).
 
-#### 5. Can I make multiple deposits to the ICO?
+#### 5. Can I make multiple deposits?
 Yes. You can for example make Bitcoin deposit today and Ether deposit tomorrow, because each deposit is tracked separately.
 
 #### 6. When will I get my SNC coins?
