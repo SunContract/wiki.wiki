@@ -1,7 +1,7 @@
 ### Misc
 
 #### 1. Your whitepaper isn't technical enough, how does the Ethereum smart contract work?
-We'll publish a technical whitepaper before the token sale.
+We'll publish a technical whitepaper describing electric power industry, blockchain & regulatory solutions before the token sale.
 
 #### 2. There's only 1 person listed as escrow. How can we trust one person?
 We'll add more trusted escrows before the token sale.
