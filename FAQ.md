@@ -39,6 +39,9 @@ You can become a member of SunContract Energy Pool in two ways:
 * First option is through ICO where you obtain SNC’s (SunContract coins), that represent electricity as a digital commodity.
 * Second option is by registering through our mobile APP and thus becoming an active user (consumer or producer).
 
+#### 8. Which countries does your solution support?
+We'd like to first focus on countries, where we are most knowledgeable of energy policy framework. This certainly are some EU jurisdictions and Dubai in UAE. China is our priority as well right after that. We found a solution to provide SunContract service within existing regulatory framework in several EU countries, for instance in Slovenia, Austria, Germany and also in some Middle Eastern countries like UAE (Dubai), Jordan and Turkey. In some parts it is not possible yet like Saudi Arabia, UAE (other emirates than Dubai). We believe we cover enough jurisdiction for project implementation.
+
 ### Token sale
 
 #### 1. When will the token sale start?
