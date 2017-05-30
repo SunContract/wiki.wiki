@@ -1,3 +1,8 @@
+### Table of contents
+* Misc (#misc)
+* About SunContract (#about)
+* [Token sale](#tokensale)
+
 ### Misc
 
 #### 1. Your whitepaper isn't technical enough, how does the Ethereum smart contract work?
