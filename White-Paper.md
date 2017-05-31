@@ -148,7 +148,7 @@ Amount raised | Milestone
 0 – 20.000 ETH | Minimum threshold
 20.000 ETH | Development of SunContract Platform
 20.000 ETH – 40.000 ETH | Implementation of SunContract Platform on national level
-40.000 ETH – 80.000 ETH | Commercialization of SunContract Platform
+40.000 ETH – 80.000 ETH | Commercialisation of SunContract Platform
 80.000 ETH – 140.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
 140.000 ETH – 200.000 ETH | Acquisitions and expansions, increasing the market share
 
