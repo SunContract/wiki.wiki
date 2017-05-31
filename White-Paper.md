@@ -153,7 +153,7 @@ Amount raised | Milestone
 140.000 ETH – 200.000 ETH | Acquisitions and expansions, increasing the market share
 
 # Conclusion
-SunContract employs an international team with vision, expertise, innovative thinking, openness, management skills, marketing knowledge, developers coming from various backgrounds from IT, energetic, finance, cryptocurrency etc. An international team, with various expertise and background assembled to implement this project. We are proud to have talented people from many companies working on this great project. Being the first in the market, connecting crypto world and electricity is a great opportunity that you should not miss and SunContract is the one to present it to you.
+SunContract employs an international team with vision, expertise, innovative thinking, openness, management skills, marketing knowledge, developers coming from various backgrounds from IT, energetic, finance, blockchain, etc. With blockchain technology evolving at this rapid pace, we see it's implementation into the energy sector unavoidable. Being the first in the market, connecting crypto world and electricity is a great opportunity that you should not miss.
 
 Welcome to digital commodity revolution.
 
