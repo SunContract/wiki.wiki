@@ -140,7 +140,7 @@ We also decided to reward early participants. The sooner you join, the greater t
 1. The process of Token Sale will start according to the project
 start strategy.
 2. During the crowdfunding process: A link will be posted on our SunContract webpage, where all token sale participants will be able to create their user accounts. We will have full transparency regarding the amount and type of funds we gather on our "scale of gathered funds".
-3. . After the 30 days period, which follows the conclusion of the token sale, our 1 billion SNC tokens will be distributed to token sale participants, including SNC tokens for reward. The value of the SNC tokens will be proportional to the total amount of funds raised. If the token sale fails to reach our minimum threshold, all of the funds will be reimbursed.
+3. After the 30 days period, which follows the conclusion of the token sale, our 1 billion SNC tokens will be distributed to token sale participants, including SNC tokens for reward. The value of the SNC tokens will be proportional to the total amount of funds raised. If the token sale fails to reach our minimum threshold, all of the funds will be reimbursed.
 
 ## Project roadmap with important milestones
 Amount raised | Milestone
