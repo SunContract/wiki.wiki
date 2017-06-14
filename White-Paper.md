@@ -109,11 +109,9 @@ A crucial aspect in developing a Suncontract Energy Pool is a mobile app. SunCon
 
 # SunContract tokens (SNC)
 
-By participating in the token sale you will receive SNC tokens. How many tokens you get depends on the amount of funds you use, and the total amount of funds gathered through the token sale, which will also determine the value of SNC tokens.
+By participating in the token sale you will receive SNC tokens. As the only crypto currency we accept on the token sale is Ether, we decided to fix the amount of SNCs to the Ethers we gather. The basis for token issuance is set at a ratio of 10.000 SNCs per 1 ETH.
 
-The price of one SNC will initially be determined in accordance with the amount of funds raised through the token sale. Early participants will be offered a discount price as explained in the following chapter. After the token sale is concluded, SNC will also be available on the cryptocurrency exchanges, where the price will be determined according to market mechanisms.
-
-SunContract will issue 1 billion SNC’s. Token value and the amount of tokens distributed to each token sale participant will be determined after the end of the token sale period, given the total amount of funds raised. 100% of funds raised through the token sale represent the 1 billion tokens issued. 80% of the tokens will be distributed to token sale participants, the rest (20%) is appointed to the team of developers, advisors and escrows. We also offer a boost to the amount of your tokens through participation in the Bounty scheme, or by obtaining the Early bird bonus.
+How many tokens you get depends on the timing of your participation. The initial price of 1 SNC will be determined upon the total amount of funds gathered.
 
 ## Bounty:
 The share of the tokens for each bounty participant will be as big as his or her contribution. The more effort one puts into promoting SunContract, the bigger the reward. A bounty will be distributed for different participation methods, such as:
@@ -123,11 +121,15 @@ The share of the tokens for each bounty participant will be as big as his or her
 * topic translating.
 
 ## Early bird bonus
-We also decided to reward early participants. The sooner you join, the greater the bonus that will be appointed to you. We will use the following schedule:
-* week 1 + 15% bonus,
-* week 2 + 10% bonus,
-* week 3 + 5% bonus,
-* week 4 no bonus.
+We decided to reward early participants. The sooner you join, the greater the bonus that will be appointed to you. We will use the following schedule:
+* week 1; 11.500 SNCs for 1 ETH
+* week 2; 11.000 SNCs for 1 ETH
+* week 3; 10.500 SNCs for 1 ETH
+* week 4; 10.000 SNCs for 1 ETH
+
+The price of one SNC will initially be determined in accordance with the amount of funds raised through the token sale. After the token sale is concluded, SNC will also be available on the cryptocurrency exchanges, where the price will be determined according to market mechanisms.
+
+SunContract will issue as many SNC’s as needed to cover all the ETHs gathered at the token sale (the cap is set at 100.000 ETH). This amount of tokens will than represent 100% of SNC token supply as no new tokens will be created after the token sale is finished. 80% of the tokens will be distributed to token sale participants, the rest (20%) is appointed to the team of developers, advisors and escrows. We also offer a boost to the amount of your tokens through participation in the Bounty scheme.
 
 # How will token sale funds be used?
 * 50% development
@@ -145,12 +147,12 @@ start strategy.
 ## Project roadmap with important milestones
 Amount raised | Milestone
 --- | ---
-0 – 20.000 ETH | Minimum threshold
-20.000 ETH | Development of SunContract Platform
-20.000 ETH – 40.000 ETH | Implementation of SunContract Platform on national level
-40.000 ETH – 80.000 ETH | Commercialisation of SunContract Platform
-80.000 ETH – 140.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
-140.000 ETH – 200.000 ETH | Acquisitions and expansions, increasing the market share
+0 – 10.000 ETH | Minimum threshold
+10.000 ETH | Development of SunContract Platform
+10.000 ETH – 20.000 ETH | Implementation of SunContract Platform on national level
+20.000 ETH – 40.000 ETH | Commercialisation of SunContract Platform
+40.000 ETH – 70.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
+70.000 ETH – 100.000 ETH | Acquisitions and expansions, increasing the market share
 
 # Conclusion
 SunContract employs an international team with vision, expertise, innovative thinking, openness, management skills, marketing knowledge, developers coming from various backgrounds from IT, energy sectors, finance, blockchain, and more. With blockchain technology evolving at this rapid pace, we see its implementation into the energy sector as unavoidable. Being the first in the market, plugging the crypto-world into electricity is a great opportunity that you should not miss.
