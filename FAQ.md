@@ -54,7 +54,9 @@ The basis for token issuance is set at a ratio of 10.000 SNCs per 1 ETH.
 You'll need to register on SunContract web page - [https://suncontract.org/#tokensale](https://suncontract.org/#tokensale).
 
 #### 4. Which cryptocurrencies do you accept?
-We'll accept Ether. If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/). *[Bitnik](https://bitnik.eu) will offer a service to help convert Euro to SNC in Slovenia.*
+We'll accept Ether.
+
+*If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/). [Bitnik](https://bitnik.eu) will offer a service to help convert Euro to SNC in Slovenia.*
 
 #### 5. Can I make multiple deposits?
 Yes, because each deposit is tracked separately.
