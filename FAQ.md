@@ -9,12 +9,12 @@
 We'll publish a technical whitepaper describing electric power industry, blockchain & regulatory solutions before the token sale.
 
 #### 2. There's only one person listed as escrow. How can we trust one person?
-We'll add more trusted escrows before the token sale.
+PhD Matjaz B. Juric is a full professor at University of Ljubljana, here is his LinkedIn profile: https://www.linkedin.com/in/matjaz-b-juric-93b645/ We'll add more trusted escrows before the token sale.
 
 ### About the project
 
 #### 1. What is SunContract?
-SunContract is a platform that utilises blockchain technology in order to create a new disruptive model for energy trading.
+SunContract is an energy trading platform that utilizes blockchain technology to create a new business model for buying and selling electricity.
 
 #### 2. What is the SunContract Energy Pool?
 This is a first step towards P2P energy exchange. SunContract Energy Pool connects renewable solar power producers and consumers.
@@ -45,19 +45,19 @@ We'd like to first focus on countries, where we are most knowledgeable of energy
 ### Token sale
 
 #### 1. When will the token sale start?
-The token sale will start in June. Exact date will be announced in the [BitcoinTalk](https://bitcointalk.org/index.php?topic=1934763.0) thread soon. You can also subscribe to our mailing list at suncontract.org for updates.
+The token sale will start on 28th of June. Read the announcement here: http://blog.suncontract.org/post/161735299363/announcement-of-suncontract-tokensale You can also subscribe to our mailing list at suncontract.org for updates.
 
 #### 2. How many tokens will be issued?
-1 billion tokens.
+The basis for token issuance is set at a ratio of 10.000 SNCs per 1 ETH.
 
 #### 3. How to participate in the token sale?
 You'll need to register on SunContract web page - [https://suncontract.org/#tokensale](https://suncontract.org/#tokensale).
 
 #### 4. Which cryptocurrencies do you accept?
-We'll accept Bitcoin and Ether. If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/).
+We'll accept Ether. If you have any other cryptocurrencies please use [ShapeShift](https://shapeshift.io/). *[Bitnik](https://bitnik.eu) will offer a service to help convert Euro to SNC in Slovenia.*
 
 #### 5. Can I make multiple deposits?
-Yes. You can for example make Bitcoin deposit today and Ether deposit tomorrow, because each deposit is tracked separately.
+Yes, because each deposit is tracked separately.
 
 #### 6. When will I get my SNC token?
 SNC tokens will be issued within 30 days after the token sale.
