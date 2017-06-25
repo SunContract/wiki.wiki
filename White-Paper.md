@@ -4,7 +4,7 @@ create a new disruptive model for buying and selling electricity.
 # Abstract
 SunContract disrupts the energy sector with a new business model supported by the blockchain technology. Blockchain takes over the role of the middle man as a technology infrastructure, which can be trusted by default since any and all transactions on the blockchain are peer-to-peer reviewable. SunContract is a platform that directly connects electricity producers and consumers into an electricity pool based on smart contracts, which is a new, exciting and positive approach toward peer-to-peer electricity trading.
 
-The SunContract’s vision is to support a global self-sufficient energy community based on renewable energy by digitalization of electricity. By making it digital, electricity becomes a globally exchangeable commodity with added value.
+The SunContract’s vision is to support a global self-sufficient energy community based on renewable energy and peer-to-peer energy trading based on blockchain and smart contracts.  By creating such ecosystem SunContract would like to contribute to a greater independence where it comes to energy.
 
 # Introduction
 SunContract is a project that connects three areas with enormous potential: electricity, blockchain and people. Growth and development in each of these fields is important for the quality of our lives. But joined together into a new, disruptive model of energy trading, they have the power to make our planet a better place to live in. Supporting SunContract means supporting sustainability because it brings together energy producers and consumers with common interests: to save money and to create a decentralized, smart and clean future.
@@ -25,7 +25,7 @@ Figure 2 shows the price and efficiency of solar panels. It is clear that over t
 Blockchain technology offers great potential too. It fits perfectly into the renewable energy sector because it enables direct (peer-to-peer) services closer to consumers and producers and offers transparency and local energy self-sustainability. With this project we could build the largest electrical power pool that will enable energy self-sufficient entities and financial benefits by combining the best features of two seemingly very different, areas. Using the advantages of blockchain technology to disrupt services in the energy sector is an innovative and thrilling prospect.
 
 ### SunContract is dedicated to:
-* Transform electrical energy into a digitally-tradable crypto-token;
+* Create a digitally-tradable crypto-token for energy trading;
 * Enable personal contribution for improving the global situation;
 * Support self-consumption and self-sufficiency;
 * Use the full potential of local renewable resources;
@@ -75,7 +75,7 @@ The five D’s represent the features of renewable solar energy that can be
 achieved with the blockchain technology:
 
 ### Digitization
-With digitalization of electricity in the form of SNC tokens we give it digital value. Electricity as a digital asset is now flexible, transferable and tradeable on the cryptocurrency exchange. All of this enhances the ability to trade electricity, execute payments and even speculate on the exchange, thereby increasing its value.
+With digitalization of electricity trading on blockchain it becomes more flexible, transparent and traceable.
 
 ### Decarbonization
 The rate of decarbonization needs to be accelerated in order to achieve the greenhouse gas (GHG) emissions target set by the U.S. and Europe at 80% by 2050 (5) and in order to achieve this goal we need to increase the utilization of renewables.
@@ -97,13 +97,13 @@ We will start by developing new services which will optimise energy trading.
 
 Firstly, we will establish the SunContract Energy pool. The idea is to join together electrical power producers and consumers and enable them to trade electricity through the Pool. After successful registration everybody can join the Pool. But in order to actually trade electricity one would need to obtain SunContract tokens (SNC). SNC’s will be issued at the SunContract token sale as a software and energy licence to use the Energy Pool.
 
-This is a simplified example of how SunContract Energy Pool will work:
+This is a simplified example of how SunContract Energy Pool could work:
 
 ### Consumer:
 First of all, registration through the mobile app is necessary to enter the Pool. Registration will be fast and easy and will enable quick and simple smart contract signing. This is all the consumer needs to do in order to start buying electricity from the Pool. If person A already has SNC from their participation in the token sale, he or she can simply use them to obtain electricity from the Pool. Other users will have to buy SNC on the exchange in order to buy electricity from the Pool. The app will allow this transformation automatically. Due to huge potential of electricity demand worldwide and competitive electricity price in the Pool, the demand for tokens will grow constantly and with it also their value.
 
 ### Producer:
-Person B has a solar power plant and he is a producer of clean renewable energy. He is currently selling his electricity to huge trading companies, where his position to negotiate is weaker. By joining the Pool, he could get better compensation for his energy. He receives SNC’s, which can then be traded on the exchange to get fiat currencies. The app will have an option to automatically transform SNC’s to Euro, Dollars or any other currencies to minimize the producer’s risk.
+Person B has a solar power plant and he is a producer of clean renewable energy. He is currently selling his electricity to huge trading companies, where his position to negotiate is weaker. By joining the Pool, he could get better compensation for his energy. He receives tokens, which can then be traded on the exchange to get fiat currencies. The app will have an option to automatically transform tokens to Euro, Dollars or any other currencies to minimize the producer’s risk.
 
 A crucial aspect in developing a Suncontract Energy Pool is a mobile app. SunContract is already developing an app in order to make it user friendly and simple. In order to be a part of the Pool you have to register through this app. Once the registration is complete you join the SunContract community and can immediately enjoy all the benefits offered, being a power producer, consumer or both (prosumer).
 
@@ -122,6 +122,7 @@ The share of the tokens for each bounty participant will be as big as his or her
 
 ## Early bird bonus
 We decided to reward early participants. The sooner you join, the greater the bonus that will be appointed to you. We will use the following schedule:
+* priority pass; 11,600 SNCs for 1 ETH
 * week 1; 11.500 SNCs for 1 ETH
 * week 2; 11.000 SNCs for 1 ETH
 * week 3; 10.500 SNCs for 1 ETH
@@ -129,7 +130,7 @@ We decided to reward early participants. The sooner you join, the greater the bo
 
 The price of one SNC will initially be determined in accordance with the amount of funds raised through the token sale. After the token sale is concluded, SNC will also be available on the cryptocurrency exchanges, where the price will be determined according to market mechanisms.
 
-SunContract will issue as many SNC’s as needed to cover all the ETHs gathered at the token sale (the cap is set at 100.000 ETH). This amount of tokens will than represent 100% of SNC token supply as no new tokens will be created after the token sale is finished. 80% of the tokens will be distributed to token sale participants, the rest (20%) is appointed to the team of developers, advisors and escrows. We also offer a boost to the amount of your tokens through participation in the Bounty scheme.
+SunContract will issue as many SNC’s as needed to cover all of the ETH gathered at the token sale (the cap is set at 100.000 ETH). This amount of tokens will then represent the base for issuing additional tokens for team members, bounties and referrals. 80% of the total SNC’s number will be held by token sale participants, the rest (20%) will be appointed to the team of developers, advisers, escrows, bounties and other costs of token sale execution. We offer a boost to the amount of your tokens through participation in the Bounty or Referral scheme. No new tokens will be created after the token distribution is finished.
 
 # How will token sale funds be used?
 * 50% development
@@ -139,17 +140,18 @@ SunContract will issue as many SNC’s as needed to cover all the ETHs gathered 
 
 ![Token sale funds distribution](https://i.imgur.com/9ZrpB4o.png)
 
-1. The process of Token Sale will start according to the project
-start strategy.
+The funds will be used for development, marketing, operations, legal, governmental duties and other expenses that will occur in next few years and are needed for developing and running the project.
+
+1. The process of Token Sale will start according to the project start strategy.
 2. During the crowdfunding process, a link will be posted on our SunContract webpage, where all token sale participants will be able to create their user accounts. We will have full transparency regarding the amount and type of funds we gather on our "scale of gathered funds".
-3. After the 30 days period, which follows the conclusion of the token sale, our 1 billion SNC tokens will be distributed to token sale participants, including SNC tokens for reward. The value of the SNC tokens will be proportional to the total amount of funds raised. If the token sale fails to reach our minimum threshold, all of the funds will be reimbursed.
+3. No later than 30 days after the conclusion of the token sale, our SNC tokens will be distributed to token sale participants, which includes SNC tokens as a reward. If the token sale fails to reach our minimum threshold, all funds will be reimbursed.
 
 ## Project roadmap with important milestones
 Amount raised | Milestone
 --- | ---
-0 – 10.000 ETH | Minimum threshold
-10.000 ETH | Development of SunContract Platform
-10.000 ETH – 20.000 ETH | Implementation of SunContract Platform on national level
+0 – 5.000 ETH | Minimum threshold
+5.000 ETH | Development of SunContract Platform
+5.000 ETH – 20.000 ETH | Implementation of SunContract Platform on national level
 20.000 ETH – 40.000 ETH | Commercialisation of SunContract Platform
 40.000 ETH – 70.000 ETH | Increasing the trading volume of SunContract Platform with renewables and energy storage
 70.000 ETH – 100.000 ETH | Acquisitions and expansions, increasing the market share
