@@ -122,8 +122,8 @@ The share of the tokens for each bounty participant will be as big as his or her
 
 ## Early bird bonus
 We decided to reward early participants. The sooner you join, the greater the bonus that will be appointed to you. We will use the following schedule:
-* priority pass; 11,600 SNCs for 1 ETH
-* week 1; 11.500 SNCs for 1 ETH
+* week 1 pre sale price; 11,600 SNCs for 1 ETH
+* week 1 regular price; 11.500 SNCs for 1 ETH
 * week 2; 11.000 SNCs for 1 ETH
 * week 3; 10.500 SNCs for 1 ETH
 * week 4; 10.000 SNCs for 1 ETH
