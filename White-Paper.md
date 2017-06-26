@@ -130,7 +130,7 @@ We decided to reward early participants. The sooner you join, the greater the bo
 
 The price of one SNC will initially be determined in accordance with the amount of funds raised through the token sale. After the token sale is concluded, SNC will also be available on the cryptocurrency exchanges, where the price will be determined according to market mechanisms.
 
-SunContract will issue as many SNC’s as needed to cover all of the ETH gathered at the token sale (the cap is set at 100.000 ETH). This amount of tokens will then represent the base for issuing additional tokens for team members, bounties and referrals. 80% of the total SNC’s number will be held by token sale participants, the rest (20%) will be appointed to the team of developers, advisers, escrows, bounties and other costs of token sale execution. We offer a boost to the amount of your tokens through participation in the Bounty or Referral scheme. No new tokens will be created after the token distribution is finished.
+SunContract will issue as many SNC’s as needed to cover all of the ETH gathered at the token sale (the cap is set at 100.000 ETH). This amount of tokens will then represent the base for issuing additional tokens for team members, bounties and referrals. 75% of the total SNC’s number will be held by token sale participants, the rest (25%) will be appointed to the team of developers, advisers, escrows, bounties and other costs of token sale execution. We offer a boost to the amount of your tokens through participation in the Bounty or Referral scheme. No new tokens will be created after the token distribution is finished.
 
 # How will token sale funds be used?
 * 50% development
