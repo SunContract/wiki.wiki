@@ -5,13 +5,18 @@
 ### Token sale
 
 #### 1. When will the token sale start?
-The token sale will start on 28th of June at 3PM UTC time. Read the announcement here: http://blog.suncontract.org/post/161735299363/announcement-of-suncontract-tokensale
+The token sale is live now! See instructions at https://suncontract.org
 
 #### 2. How to participate in the token sale?
-You'll need to register on SunContract web page - [https://suncontract.org/#tokensale](https://suncontract.org/#tokensale). Then you'll receive further instructions via email.
+Follow instructions on SunContract web page - [https://suncontract.org/#tokensale](https://suncontract.org/#tokensale).
 
 #### 3. How to participate in the token sale?
-To be entitled to a Pre Sale bonus in the first week of the token sale, register your address until the Token Sale starts. To learn more, [read this blog post](http://blog.suncontract.org/post/162275221728/pre-sale-registration-period-extended-until).
+Send ETH from any supported wallet. We recommend MyEtherWallet.
+
+* ICO address for ETH contributions: **0x5fb3D432bae33FCd418edE263D98D7440E7fA3ea**
+* SNC Token address: 0xF4134146AF2d511Dd5EA8cDB1C4AC88C57D60404
+* Recommended GAS limit: 200,000
+* Data field: Optional
 
 #### 4. How many tokens will be issued?
 The basis for token supply is set at the ratio of 10.000 to 11.600 SNC per 1 ETH, depending on the participation dates, which are as follows:
@@ -22,7 +27,7 @@ The basis for token supply is set at the ratio of 10.000 to 11.600 SNC per 1 ETH
 * Fourth week (from July 19th to July 25th) 1 ETH will be worth 10.000 SNC;
 
 #### 5. Which cryptocurrencies do you accept?
-We'll accept Ether via a smart contract. The address of the smart contract will be sent out via email when the token sale starts and published on our website. Make sure to double check that the address is indeed a correct one.
+We accept Ether via a smart contract. The address of the smart contract is **0x5fb3D432bae33FCd418edE263D98D7440E7fA3ea**. Make sure to double check that the address matches the one on the website.
 
 *If you have any other cryptocurrencies you can use [ShapeShift](https://shapeshift.io/) to convert other cryptocurrencies into ETH. [Bitnik](https://bitnik.eu) will offer a service to help convert Euro to SNC in Slovenia.*
 
@@ -30,7 +35,7 @@ We'll accept Ether via a smart contract. The address of the smart contract will 
 Yes, because each deposit is tracked separately.
 
 #### 7. When will I get my SNC tokens?
-SNC tokens will be issued automatically after the token sale. The Ethereum address from which you have sent your ETH will be credited with SNC tokens.
+SNC tokens are issued to your address automatically after your contribution.
 
 #### 8. Which wallet can I use to invest?
 Any wallet that supports ERC20 tokens. We recommend MyEtherWallet. [Instructions for MyEtherWallet](https://suncontract.org/res/MyEtherWallet.pdf).
