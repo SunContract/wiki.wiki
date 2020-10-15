@@ -232,13 +232,13 @@ To transfer funds to the platform, follow these steps:
 
 Sign up for the platform via link https://suncontract.energy  
 
-* Click on the tab <<Profile>> 
+* Click on the tab **Profile **
 
-* Click on the section << Funding >> 
+* Click on the section **Funding** 
 
-* Select the option <<Deposit>> 
+* Select the option **Deposit**
 
-* Enter the amount you want to transfer (EUR) in the box and click the button <<Confirm>>  
+* Enter the amount you want to transfer (EUR) in the box and click the button **Confirm**
 
  
 
