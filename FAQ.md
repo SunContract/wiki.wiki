@@ -11,15 +11,15 @@ The SunContract platform (or energy marketplace), represents a revolution in the
 #### 2. What are the energy sources available on the SunContract platform?  
 At SunContract, we exclusively offer electricity from the following sources:  
 
-* Sun 
+*** Sun **
 
-* Wind 
+*** Wind **
 
-* Hydro 
+*** Hydro **
 
-* Cogeneration 
+*** Cogeneration **
 
-* Biomass 
+*** Biomass **
 
 #### 3. What are the benefits for consumers, producers and solar power plant owners? 
 The SunContract market offers countless opportunities and benefits for electricity consumers, electricity producers as well as self-sufficient prosumers (those who produce and consume their own energy): 
@@ -27,35 +27,35 @@ The SunContract market offers countless opportunities and benefits for electrici
 
 ## Consumer benefits include:
 
-* The option to make direct agreements with producers for a lower electricity price. 
+* The option to **make direct agreements** with producers for a lower electricity price. 
 
-* Access and use of renewable energy without having to invest in production infrastructure such as a solar power plant. 
+* Access and **use of renewable energy without having to invest in production infrastructure** such as a solar power plant. 
 
-* An easy to use platform. 
+* An **easy to use platform. **
 
-* Regular monitoring of consumption through advanced applications. 
+* Regular **monitoring of consumption** through advanced applications. 
 
  
 
 ## Producer benefits include:
 
-* Possibility of direct agreement with the consumer enabling them to sell their surplus at higher prices 
+* Possibility of **direct agreement with the consumer** enabling them to sell their surplus at higher prices 
 
-* The opportunity to consume their own electricity regardless of the location of the power plant. 
+* The opportunity to **consume their own electricity regardless of the location of the power plant. **
 
-* Greater flexibility in selling electricity and creating your own circle of customers. 
+* **Greater flexibility in selling** electricity and creating your own circle of customers. 
 
-* Automated monthly invoicing and inflow to their bank account. 
+* **Automated monthly invoicing** and inflow to their bank account. 
 
-* Updated production overview through our monitoring platform feature. 
+* Updated production overview through our **monitoring platform feature. **
 
  
 
 ## Benefits for self-sufficient prosumers:
 
-* Real-time access to their production and consumption data. 
+* **Real-time access** to their production and consumption data. 
 
-* Independent decision-making on the distribution of surplus electricity at the end of the year. 
+* Independent decision-making on the **distribution or transfer of surplus electricity** at the end of the year. 
 
 
 
@@ -67,7 +67,7 @@ With blockchain as the technological facilitator, the SunContract platform enabl
 #### 5. Why is there a need for SNC token?  
 Blockchain technology, while a crucial infrastructure on which the SunContract platform runs, is not compatible with traditional fiat currencies. This is why transactions are settled in SNC tokens.  
 
-We wanted to make the platform as easy to use as possible, and so our customers can in fact still pay and receive EUR currency, by way of SEPA – our integrated fiat gateway that enables those who do not know anything about blockchain, to still use the platform easily.   
+We wanted to make the platform as easy to use as possible, and so our customers can in fact still pay and receive EUR currency, by way of **SEPA** – our integrated fiat gateway that enables those who do not know anything about blockchain, to still use the platform easily.   
 
 
 # GETTING STARTED
