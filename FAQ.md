@@ -11,15 +11,15 @@ The SunContract platform (or energy marketplace), represents a revolution in the
 #### 2. What are the energy sources available on the SunContract platform?  
 At SunContract, we exclusively offer electricity from the following sources:  
 
-*** Sun **
+* Sun
 
-*** Wind **
+* Wind
 
-*** Hydro **
+* Hydro
 
-*** Cogeneration **
+* Cogeneration
 
-*** Biomass **
+* Biomass
 
 #### 3. What are the benefits for consumers, producers and solar power plant owners? 
 The SunContract market offers countless opportunities and benefits for electricity consumers, electricity producers as well as self-sufficient prosumers (those who produce and consume their own energy): 
@@ -31,7 +31,7 @@ The SunContract market offers countless opportunities and benefits for electrici
 
 * Access and **use of renewable energy without having to invest in production infrastructure** such as a solar power plant. 
 
-* An **easy to use platform. **
+* An **easy to use platform**. 
 
 * Regular **monitoring of consumption** through advanced applications. 
 
@@ -41,13 +41,13 @@ The SunContract market offers countless opportunities and benefits for electrici
 
 * Possibility of **direct agreement with the consumer** enabling them to sell their surplus at higher prices 
 
-* The opportunity to **consume their own electricity regardless of the location of the power plant. **
+* The opportunity to **consume their own electricity regardless of the location of the power plant**.
 
 * **Greater flexibility in selling** electricity and creating your own circle of customers. 
 
 * **Automated monthly invoicing** and inflow to their bank account. 
 
-* Updated production overview through our **monitoring platform feature. **
+* Updated production overview through our **monitoring platform feature**.
 
  
 
