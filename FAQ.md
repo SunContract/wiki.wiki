@@ -1,7 +1,7 @@
 ### Table of contents
-* GENERAL INFORMATION
-* GETTING STARTED
-* USING THE PLATFORM
+* [GENERAL INFORMATION](#general-information)
+* [GETTING STARTED](#getting-started)
+* [USING THE PLATFORM](#using-the-platform)
 
 # GENERAL INFORMATION
 
