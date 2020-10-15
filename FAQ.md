@@ -232,7 +232,7 @@ To transfer funds to the platform, follow these steps:
 
 Sign up for the platform via link https://suncontract.energy  
 
-* Click on the tab **Profile **
+* Click on the tab **Profile**
 
 * Click on the section **Funding** 
 
